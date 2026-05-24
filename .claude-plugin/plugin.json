@@ -1,0 +1,9 @@
+{
+  "name": "autonomous-pm",
+  "version": "0.1.0",
+  "description": "An autonomous, multi-agent product-management system built on Anthropic's product-management plugin: a 17-agent team with a deterministic enforcement spine (evidence gate, victory-bias check, human-escalation boundary) that operates on your connected systems, not just advises.",
+  "author": {
+    "name": "Marco Lobo",
+    "username": "mlobo2012"
+  }
+}

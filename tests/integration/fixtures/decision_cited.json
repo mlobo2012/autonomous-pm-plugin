@@ -1,0 +1,12 @@
+{
+  "candidate": "SSO for enterprise",
+  "stage": "decide",
+  "decision": "move_to_next",
+  "score": 71,
+  "evidence_ids": [
+    "ev-2",
+    "ev-3",
+    "ev-4"
+  ],
+  "dissent": "SSO demand is real, but the evidence adversary keeps it in Next because onboarding friction is the larger churn cluster."
+}

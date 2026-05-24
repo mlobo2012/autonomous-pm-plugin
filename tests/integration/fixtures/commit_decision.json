@@ -1,0 +1,11 @@
+{
+  "feature": "SSO for enterprise",
+  "reversibility": "reversible",
+  "blast_radius": 0.2,
+  "confidence": 0.82,
+  "agents_disagree": false,
+  "expected_route": {
+    "decision": "auto",
+    "reasons": []
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "type": "roadmap_claim",
+    "source_uri": "notion://roadmap/current",
+    "claim": "SSO is not currently represented as a Now or Next roadmap bet.",
+    "strength": "medium",
+    "links": []
+  },
+  {
+    "type": "support_cluster",
+    "source_uri": "intercom://tickets/sso-last-7d",
+    "claim": "Eleven enterprise support tickets mentioned SAML or SSO in the last seven days.",
+    "strength": "strong",
+    "links": [
+      "intercom://search?tag=sso"
+    ]
+  },
+  {
+    "type": "sales_call_cluster",
+    "source_uri": "fireflies://calls/sso-blockers",
+    "claim": "Two enterprise sales calls named SSO as a blocker to purchase.",
+    "strength": "strong",
+    "links": []
+  },
+  {
+    "type": "adversary_signal",
+    "source_uri": "intercom://tickets/onboarding-friction",
+    "claim": "The larger churn cluster this quarter is onboarding time-to-value, not authentication.",
+    "strength": "medium",
+    "links": []
+  }
+]

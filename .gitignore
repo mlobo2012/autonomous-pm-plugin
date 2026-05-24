@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+evidence-store/*.jsonl
+decisions/
+*.log
+.DS_Store

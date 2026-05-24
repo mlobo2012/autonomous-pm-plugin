@@ -1,0 +1,36 @@
+{
+  "cycle": "sso-enterprise-t0-to-t-plus-30d",
+  "stages": {
+    "sense": {
+      "drift": "ambiguous"
+    },
+    "decide": {
+      "uncited_gate": {
+        "ok": false,
+        "missing": []
+      },
+      "blocked_uncited": true,
+      "cited_gate": {
+        "ok": true,
+        "missing": []
+      },
+      "accepted_cited": true
+    },
+    "de_risk": {
+      "route": {
+        "decision": "auto",
+        "reasons": []
+      }
+    },
+    "learn": {
+      "adjudication": {
+        "verdict": "iterate",
+        "cleared_target": false
+      }
+    },
+    "align": {
+      "final_verdict": "iterate"
+    }
+  },
+  "final_verdict": "iterate"
+}

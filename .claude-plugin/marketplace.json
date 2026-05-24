@@ -1,0 +1,15 @@
+{
+  "name": "autonomous-pm-marketplace",
+  "owner": {
+    "name": "Marco Lobo",
+    "url": "https://github.com/mlobo2012"
+  },
+  "plugins": [
+    {
+      "name": "autonomous-pm",
+      "source": "./",
+      "description": "Autonomous PM turns Anthropic's product-management plugin into a gated 17-agent operating loop with evidence, escalation, and launch learning.",
+      "version": "0.1.0"
+    }
+  ]
+}
