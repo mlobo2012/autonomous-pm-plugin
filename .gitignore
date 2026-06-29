@@ -4,3 +4,8 @@ evidence-store/*.jsonl
 decisions/
 *.log
 .DS_Store
+
+# test + runtime artifacts
+evidence/
+evidence-store/
+.pytest_cache/
