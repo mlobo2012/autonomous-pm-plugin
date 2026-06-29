@@ -96,3 +96,12 @@ It is not zero-setup full autonomy out of the box. You install the plugin, conne
 - Cemri et al. Why Do Multi-Agent LLM Systems Fail? MAST taxonomy, 41-86.7% failure, arXiv:2503.13657: https://arxiv.org/abs/2503.13657
 - Teresa Torres Continuous Discovery Habits / Opportunity Solution Trees: https://www.producttalk.org/opportunity-solution-trees/
 - Melissa Perri Escaping the Build Trap / feature factory: https://www.befreed.ai/book/escaping-the-build-trap-by-melissa-perri
+
+## Running the tests
+
+```bash
+pip install -r requirements.txt   # only dependency is pytest
+bash scripts/run-tests.sh          # unit + integration + hook tests + plugin validation
+```
+
+`scripts/e2e-claude-code.sh` runs offline and falls back to plugin validation when the `claude` CLI is not installed. `scripts/e2e-live-enforcement.sh` requires the `claude` CLI on your PATH and exits non-zero without it, by design, so it is not run in CI environments that lack Claude Code.
