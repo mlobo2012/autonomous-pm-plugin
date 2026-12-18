@@ -41,4 +41,14 @@ if [ -n "$plain_output" ]; then
     fail "non-decision write produced output: $plain_output"
 fi
 
+# Exercise the configured command as Claude does when the plugin path has spaces.
+ln -s "$REPO_ROOT" "$TMP_DIR/plugin with spaces"
+export CLAUDE_PLUGIN_ROOT="$TMP_DIR/plugin with spaces"
+configured_command=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["hooks"]["PreToolUse"][0]["hooks"][0]["command"])' "$REPO_ROOT/hooks/hooks.json")
+configured_output=$(printf '%s' "$missing_payload" | sh -c "$configured_command") || fail "configured hook failed with spaces in plugin path"
+case "$configured_output" in
+    *block*) ;;
+    *) fail "configured hook did not block missing evidence" ;;
+esac
+
 echo "PASS: evidence gate hook"
